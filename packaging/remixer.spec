@@ -8,6 +8,7 @@ datas, binaries, hidden = collect_all("winrt")  # song info; loaded by name, so 
 hidden += ["win32timezone", "pythoncom", "win32com.client.dynamic"]
 a = Analysis(
     [os.path.join(here, "..", "remixer.pyw")],
+    pathex=[os.path.dirname(here)],  # where the remixer package is
     binaries=binaries, hiddenimports=hidden,
     datas=datas + [(os.path.join(made, "remixer.ico"), "."),
                    (os.path.join(made, "LICENCES.txt"), ".")],

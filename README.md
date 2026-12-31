@@ -147,6 +147,8 @@ python remixer.pyw
 
 After that you can just double-click `remixer.pyw`.
 
+If you change something, `python -m pip install pytest` and then `python -m pytest` runs the tests. They use a pretend Windows, so your real volumes and settings are left alone.
+
 ## Building your own exe
 
 Download the repository and double-click `build.bat`. It fetches the packages it needs into a folder of its own, then builds the app. Give it a few minutes.
